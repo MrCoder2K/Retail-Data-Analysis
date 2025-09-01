@@ -63,25 +63,23 @@ Retail businesses struggle to optimize operations without clear visibility into 
 ---
 
 ```
-
-```
+# RETAIL-DATA-ANALYSIS
 
 RETAIL-DATA-ANALYSIS/
 │
 ├── data/
 │ ├── raw/ # Raw input datasets
 │ │ ├── Retail_Data_Response.csv
-│ │ └── Retail_Data_Transactions.csv
-│ │
-│ └── processed/ # Cleaned & processed outputs
-│ ├── AddAnlys.xlsx
-│ └── MainData.xlsx
+│ │ ├── Retail_Data_Transactions.csv
+│ ├── processed/ # Cleaned & processed outputs
+│ │ ├── AddAnlys.xlsx
+│ │ ├── MainData.xlsx
 │
 ├── notebooks/
-│ └── Data Cleaning and Preparation.ipynb # Python notebook for cleaning & EDA
+│ ├── Data Cleaning and Preparation.ipynb # Python notebook for cleaning & EDA
 │
 ├── .gitignore # Ignored files
-└── README.md # Project documentation
+├── README.md # Project documentation
 
 ---
 
